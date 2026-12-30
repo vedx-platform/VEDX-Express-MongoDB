@@ -1,0 +1,155 @@
+name: vedx_frontend
+description: "VEDX is a next-generation education platform connecting learning, management, and technology for smart institutions."
+
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.11.5
+
+# ---------------------------- CORE DEPENDENCIES ---------------------------- #
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.9
+
+  # ---------------- STATE MANAGEMENT ---------------- #
+  get: ^4.7.3
+
+  # ---------------- NETWORKING ---------------- #
+  dio: ^5.9.2
+  pretty_dio_logger: ^1.4.0
+
+  # ---------------- LOCAL STORAGE ---------------- #
+  hive: ^2.2.3
+  hive_flutter: ^1.1.0
+  shared_preferences: ^2.5.5
+  flutter_secure_storage: ^11.0.0
+  path_provider: ^2.1.5
+
+  # ---------------- FIREBASE / NOTIFICATIONS ---------------- #
+  firebase_messaging: ^16.2.0
+  flutter_local_notifications: ^22.3.0
+
+  # ---------------- UI / UX ---------------- #
+  google_fonts: ^8.1.0
+  flutter_svg: ^2.2.4
+  cached_network_image: ^3.4.1
+  shimmer: ^3.0.0
+  skeletonizer: ^2.1.3
+  lottie: ^3.3.3
+  animated_text_kit: ^4.3.0
+
+  # ---------------- UI COMPONENTS ---------------- #
+  percent_indicator: ^4.2.5
+  fl_chart: ^1.2.0
+  readmore: ^3.0.0
+  smooth_page_indicator: ^2.0.1
+  carousel_slider: ^5.1.2
+
+  # ---------------- INPUT / MEDIA ---------------- #
+  image_picker: ^1.2.2
+  qr_flutter: ^4.1.0
+
+  # ---------------- UTILITIES ---------------- #
+  intl: ^0.20.2
+  logger: ^2.7.0
+  uuid: ^4.5.3
+  mime: ^2.0.0
+  path: ^1.9.1
+  url_launcher: ^6.3.2
+
+  # ---------------- DEVICE / SYSTEM ---------------- #
+  connectivity_plus: ^7.1.1
+  device_info_plus: ^13.2.0
+  flutter_timezone: ^5.0.2
+  timezone: ^0.11.0
+
+  # ---------------- AUTH / SECURITY ---------------- #
+  jwt_decode: ^0.3.1
+  sms_autofill: ^2.4.1
+  screen_protector: ^1.5.3
+  freerasp: ^8.2.1
+
+  # ---------------- REAL-TIME ---------------- #
+  socket_io_client: ^3.1.4
+
+  # ---------------- ENVIRONMENT ---------------- #
+  flutter_map: ^8.3.0
+  latlong2: ^0.10.1
+  geolocator: ^14.0.2
+  geocoding: ^4.0.0
+  http: ^1.6.0
+  file_picker: 12.0.0-beta.1
+  form_builder_validators: ^11.3.0
+  mask_text_input_formatter: ^2.9.0
+
+# ---------------------------- DEV DEPENDENCIES ---------------------------- #
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  flutter_lints: ^6.0.0
+  mocktail: ^1.0.5
+  build_runner: ^2.4.13
+  hive_generator: ^2.0.1
+  flutter_launcher_icons: ^0.14.4
+
+# ---------------------------- FLUTTER SETTINGS ---------------------------- #
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/images/
+    - assets/animations/
+    - assets/illustrations/empty_state/
+    - assets/illustrations/
+    - assets/fonts/
+    - assets/branding/
+    - assets/branding/logos/
+    - assets/branding/symbols/
+    - assets/branding/splash/
+    - assets/branding/launcher/
+    - assets/images/banners/
+
+  fonts:
+    - family: Inter
+      fonts:
+        - asset: assets/fonts/Inter-Regular.ttf
+          weight: 400
+
+        - asset: assets/fonts/Inter-Medium.ttf
+          weight: 500
+
+        - asset: assets/fonts/Inter-SemiBold.ttf
+          weight: 600
+
+        - asset: assets/fonts/Inter-Bold.ttf
+          weight: 700
+
+
+flutter_launcher_icons:
+  android: true
+  ios: true
+
+  image_path: assets/branding/launcher/app_icon.png
+
+  web:
+    generate: false
+
+  windows:
+    generate: false
+
+  macos:
+    generate: false
+
+  linux:
+    generate: false
+
+  remove_alpha_ios: true
+
+  min_sdk_android: 21
+
+
+

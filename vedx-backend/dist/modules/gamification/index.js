@@ -1,0 +1,11 @@
+import { Router } from 'express';
+import badges from './badges/index.js';
+import leaderboard from './leaderboard/index.js';
+import points from './points/index.js';
+import streak from './streak/index.js';
+const router = Router();
+router.use('/badges', badges);
+router.use('/leaderboard', leaderboard);
+router.use('/points', points);
+router.use('/streak', streak);
+export default router;

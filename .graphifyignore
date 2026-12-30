@@ -1,0 +1,72 @@
+# =========================
+# GLOBAL
+# =========================
+.git/
+.idea/
+.vscode/
+*.log
+coverage/
+graphify-out/
+vedx-docs/
+
+# =========================
+# FLUTTER FRONTEND
+# =========================
+vedx_frontend/build/
+vedx_frontend/.dart_tool/
+vedx_frontend/.flutter-plugins
+vedx_frontend/.flutter-plugins-dependencies
+vedx_frontend/.packages
+vedx_frontend/.pub/
+vedx_frontend/.pub-cache/
+
+# Android
+vedx_frontend/android/.gradle/
+vedx_frontend/android/build/
+vedx_frontend/android/app/build/
+
+# iOS
+vedx_frontend/ios/Pods/
+vedx_frontend/ios/build/
+
+# Desktop/Web
+vedx_frontend/linux/build/
+vedx_frontend/windows/build/
+vedx_frontend/macos/build/
+vedx_frontend/web/build/
+
+# Generated Dart files
+vedx_frontend/**/*.g.dart
+vedx_frontend/**/*.freezed.dart
+vedx_frontend/**/*.gen.dart
+vedx_frontend/**/*.mocks.dart
+
+# Assets (optional)
+vedx_frontend/assets/videos/
+vedx_frontend/assets/temp/
+
+# =========================
+# EXPRESS BACKEND
+# =========================
+vedx_backend/node_modules/
+vedx_backend/dist/
+vedx_backend/build/
+vedx_backend/.env
+vedx_backend/.env.*
+vedx_backend/npm-debug.log*
+vedx_backend/yarn-debug.log*
+vedx_backend/yarn-error.log*
+vedx_backend/.cache/
+
+# Optional uploads/temp
+vedx_backend/uploads/
+vedx_backend/temp/
+
+# =========================
+# OPTIONAL LARGE FILES
+# =========================
+*.mp4
+*.zip
+*.apk
+*.aab
+*.ipa

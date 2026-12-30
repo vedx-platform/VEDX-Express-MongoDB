@@ -1,0 +1,5 @@
+export const AUTH_CONSTANTS = {
+    SALT_ROUNDS: 10,
+    CACHE_NAMESPACE: 'auth',
+    REGISTRATION_CACHE_TTL_SECONDS: 600,
+};

@@ -1,0 +1,128 @@
+# =========================================================
+# GLOBAL
+# =========================================================
+.DS_Store
+Thumbs.db
+*.log
+*.tmp
+*.swp
+
+.idea/
+.vscode/
+
+# Environment
+.env
+.env.*
+!.env.example
+
+# Coverage
+coverage/
+
+# =========================================================
+# FLUTTER FRONTEND
+# =========================================================
+
+# Flutter/Dart/Pub
+vedx_frontend/.dart_tool/
+vedx_frontend/.packages
+vedx_frontend/.flutter-plugins
+vedx_frontend/.flutter-plugins-dependencies
+vedx_frontend/.pub/
+vedx_frontend/.pub-cache/
+
+# Build outputs
+vedx_frontend/build/
+vedx_frontend/**/build/
+
+# Generated files
+vedx_frontend/**/*.g.dart
+vedx_frontend/**/*.freezed.dart
+vedx_frontend/**/*.gen.dart
+vedx_frontend/**/*.mocks.dart
+
+# Android
+vedx_frontend/android/.gradle/
+vedx_frontend/android/local.properties
+vedx_frontend/android/app/debug/
+vedx_frontend/android/app/profile/
+vedx_frontend/android/app/release/
+
+# iOS
+vedx_frontend/ios/Pods/
+vedx_frontend/ios/.symlinks/
+vedx_frontend/ios/Flutter/Flutter.framework
+vedx_frontend/ios/Flutter/Flutter.podspec
+vedx_frontend/ios/build/
+
+# macOS
+vedx_frontend/macos/Pods/
+vedx_frontend/macos/build/
+
+# Linux/Windows/Web
+vedx_frontend/linux/build/
+vedx_frontend/windows/build/
+vedx_frontend/web/build/
+
+# Flutter symbols
+vedx_frontend/app.*.symbols
+
+# IDE
+vedx_frontend/.metadata
+
+# Optional large assets
+vedx_frontend/assets/temp/
+vedx_frontend/assets/videos/
+
+# =========================================================
+# EXPRESS / NODE BACKEND
+# =========================================================
+
+# Dependencies
+vedx_backend/node_modules/
+
+# Build outputs
+vedx_backend/dist/
+vedx_backend/build/
+
+# Logs
+vedx_backend/npm-debug.log*
+vedx_backend/yarn-debug.log*
+vedx_backend/yarn-error.log*
+vedx_backend/pnpm-debug.log*
+
+# Cache
+vedx_backend/.cache/
+
+# Runtime/temp
+vedx_backend/tmp/
+vedx_backend/temp/
+vedx_backend/uploads/
+
+# TypeScript
+vedx_backend/*.tsbuildinfo
+
+# =========================================================
+# SECRETS & KEYS
+# =========================================================
+
+*.jks
+*.keystore
+google-services.json
+GoogleService-Info.plist
+firebase-adminsdk*.json
+
+# =========================================================
+# GENERATED OUTPUTS
+# =========================================================
+
+graphify-out/
+
+# APK / AAB / IPA
+*.apk
+*.aab
+*.ip
+
+# Archives
+*.zip
+*.tar
+*.gz

@@ -1,0 +1,29 @@
+import { z } from 'zod';
+export const createPeriodSchema = z.object({
+    organizationId: z.string().uuid('Invalid organization ID format'),
+    campusId: z.string().uuid('Invalid campus ID format').optional(),
+    name: z.string().min(2, 'Name must be at least 2 characters'),
+    code: z
+        .string()
+        .min(2)
+        .max(20)
+        .regex(/^[A-Z0-9_]+$/, 'Code must contain uppercase letters, numbers, and underscores'),
+    startDate: z.string().regex(/^\d{4}-\d{2}-\d{2}$/, 'startDate must be YYYY-MM-DD'),
+    endDate: z.string().regex(/^\d{4}-\d{2}-\d{2}$/, 'endDate must be YYYY-MM-DD'),
+    isCurrent: z.boolean().optional(),
+});
+export const updatePeriodSchema = z.object({
+    name: z.string().min(2).optional(),
+    startDate: z
+        .string()
+        .regex(/^\d{4}-\d{2}-\d{2}$/)
+        .optional(),
+    endDate: z
+        .string()
+        .regex(/^\d{4}-\d{2}-\d{2}$/)
+        .optional(),
+    isCurrent: z.boolean().optional(),
+});
+export const periodIdParamSchema = z.object({
+    id: z.string().uuid('Invalid academic period ID format'),
+});

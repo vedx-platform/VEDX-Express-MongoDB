@@ -1,0 +1,13 @@
+import { Router } from 'express';
+import route from './route/index.js';
+import stop from './stop/index.js';
+import assignment from './assignment/index.js';
+import vehicle from './vehicle/index.js';
+import tracking from './tracking/index.js';
+const router = Router();
+router.use('/routes', route);
+router.use('/stops', stop);
+router.use('/assignments', assignment);
+router.use('/vehicles', vehicle);
+router.use('/tracking', tracking);
+export default router;
